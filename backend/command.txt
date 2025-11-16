@@ -1,0 +1,7 @@
+OPEN CMD THEN->
+python -m venv env
+env\Scripts\activate
+If you get a security error, run:
+Set-ExecutionPolicy Unrestricted -Scope Process
+
+pip install pandas
